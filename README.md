@@ -11,10 +11,10 @@ Full-stack developer (React, Next.js, Node.js, TypeScript, MongoDB) and competit
 
 ## Tech
 
-Languages: C, C++, Java, JavaScript, TypeScript, SQL, Python
-Web: React, Next.js, Node.js
-Data: MongoDB (Atlas Vector Search), SQL
-Tools: Git, GitHub
+- **Languages:** C, C++, Java, JavaScript, TypeScript, SQL, Python
+- **Web:** React, Next.js, Node.js
+- **Data:** MongoDB (Atlas Vector Search), SQL
+- **Tools:** Git, GitHub
 
 ## Elsewhere
 
